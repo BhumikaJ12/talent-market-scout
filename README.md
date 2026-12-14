@@ -54,7 +54,6 @@ Each run writes to `samples/<request>/`:
 - `scout/models.py` Pydantic schemas for structured output
 - `scout/llm.py` provider setup, structured output with retries, quota fail-fast
 - `tests/` offline tests
-- `GUIDE.md` design notes
 
 ## Design decisions
 - **Numbers come from code, not the LLM.** The model never does arithmetic.
