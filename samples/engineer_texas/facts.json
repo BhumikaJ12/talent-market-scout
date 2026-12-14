@@ -1,0 +1,84 @@
+{
+  "relevant_postings": 48,
+  "total_unique_postings": 49,
+  "salary": {
+    "postings_with_pay": 48,
+    "share_disclosing_pay": 1.0,
+    "pay_predicted_by_adzuna": 40,
+    "pay_stated_by_employer": 8,
+    "pay_source_unknown": 0,
+    "median": 130006,
+    "p25": 83190,
+    "p75": 189135
+  },
+  "top_employers": [
+    [
+      "DataAnnotation",
+      15
+    ],
+    [
+      "Housecall Pro",
+      6
+    ],
+    [
+      "IBM",
+      4
+    ],
+    [
+      "Judge Group, Inc.",
+      4
+    ],
+    [
+      "dbt Labs",
+      4
+    ]
+  ],
+  "recency": {
+    "median_age_days": 6,
+    "posted_last_14_days": 32
+  },
+  "top_skills": [
+    [
+      "Machine Learning",
+      15
+    ],
+    [
+      "DevOps",
+      15
+    ],
+    [
+      "Linux",
+      3
+    ],
+    [
+      "C++",
+      3
+    ],
+    [
+      "C",
+      2
+    ],
+    [
+      "Java",
+      2
+    ],
+    [
+      "Agile",
+      1
+    ],
+    [
+      "TypeScript",
+      1
+    ],
+    [
+      "npm",
+      1
+    ],
+    [
+      "Redux",
+      1
+    ]
+  ],
+  "postings_with_skills": 48,
+  "currency": "USD"
+}

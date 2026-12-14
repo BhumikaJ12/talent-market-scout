@@ -1,0 +1,84 @@
+{
+  "relevant_postings": 49,
+  "total_unique_postings": 49,
+  "salary": {
+    "postings_with_pay": 5,
+    "share_disclosing_pay": 0.1,
+    "pay_predicted_by_adzuna": 0,
+    "pay_stated_by_employer": 5,
+    "pay_source_unknown": 0,
+    "median": 1450000,
+    "p25": 850000,
+    "p75": 1775000
+  },
+  "top_employers": [
+    [
+      "Eurofins GSC IT DC",
+      3
+    ],
+    [
+      "Smiths Detection",
+      2
+    ],
+    [
+      "Target",
+      2
+    ],
+    [
+      "Euromonitor",
+      2
+    ],
+    [
+      "India\u2019s first online school",
+      1
+    ]
+  ],
+  "recency": {
+    "median_age_days": 10,
+    "posted_last_14_days": 35
+  },
+  "top_skills": [
+    [
+      "SQL",
+      4
+    ],
+    [
+      "Power BI",
+      2
+    ],
+    [
+      "Python",
+      2
+    ],
+    [
+      "DAX",
+      1
+    ],
+    [
+      "Power Query",
+      1
+    ],
+    [
+      "UPI",
+      1
+    ],
+    [
+      "PySpark",
+      1
+    ],
+    [
+      "SAS",
+      1
+    ],
+    [
+      "PL/SQL",
+      1
+    ],
+    [
+      "Databricks",
+      1
+    ]
+  ],
+  "postings_with_skills": 49,
+  "currency": "INR"
+}
