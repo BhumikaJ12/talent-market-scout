@@ -7,3 +7,4 @@ __pycache__/
 # Do not commit the assessment document
 *Assessment*.pdf
 .DS_Store
+GUIDE.md
