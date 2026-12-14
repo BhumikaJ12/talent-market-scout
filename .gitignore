@@ -1,0 +1,8 @@
+.env
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.cache/
+# Do not commit the assessment document
+*Assessment*.pdf

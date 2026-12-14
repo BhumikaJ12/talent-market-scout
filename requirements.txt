@@ -1,0 +1,9 @@
+langgraph>=1.0
+langchain-core
+langchain-openai
+# langchain-anthropic    # if LLM_PROVIDER=anthropic
+# langchain-google-genai # if LLM_PROVIDER=google
+pydantic>=2
+requests
+python-dotenv
+pytest
